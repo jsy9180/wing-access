@@ -1,8 +1,8 @@
 # WING Access
 
-Keyboard and screen-reader control for the Behringer WING family, developed by **Seongyyeol Jang**.
+Keyboard and screen-reader control for the Behringer WING family, developed by **Seongyeol Jang**.
 
-[Download 1.2.10](https://github.com/jsy9180/wing-access/releases/tag/v1.2.10) · [Report a problem](https://github.com/jsy9180/wing-access/issues)
+[Download 1.3.0](https://github.com/jsy9180/wing-access/releases/tag/v1.3.0) · [Report a problem](https://github.com/jsy9180/wing-access/issues)
 
 ## Start
 
@@ -20,7 +20,7 @@ Free for individual users. Redistribution is prohibited. See [LICENSE.txt](LICEN
 
 ## 한국어
 
-WING Access는 WING 제품군을 키보드와 스크린 리더로 제어하는 프로그램입니다. 개발자는 **Seongyyeol Jang**입니다.
+WING Access는 WING 제품군을 키보드와 스크린 리더로 제어하는 프로그램입니다. 개발자는 **Seongyeol Jang**입니다.
 
 Windows 10/11 x64와 .NET Framework 4.8이 필요합니다. ZIP 전체를 쓰기 가능한 폴더에 풀고 `bin\WingAccess.exe`를 실행하십시오. **File > Connect to console...**에서 연결하거나 오프라인으로 연습할 수 있습니다. 다운로드한 패키지의 `docs/index.html`에 한·영 가이드와 단축키 목록이 있습니다.
 

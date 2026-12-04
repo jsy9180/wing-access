@@ -1,8 +1,8 @@
-WING Access 1.2.10
-2026-11-23
+WING Access 1.3.0
+2026-12-04
 
-- Choose which channels and auxes follow the global MAIN/ALT switch in Console > Batch editing > Global input selection members.
-- Use Talkback assignments in strip Config to choose which Talk button unmutes or solos the strip.
-- Partial snippet recall checks the target processor model. Confirming edits to large snippets is faster.
-- Global safes preserves changes made elsewhere. Adding a target during batch editing uses its latest value.
-- Recording on Monitor A or B EQ and delay pages uses the selected monitor. A temporary meter subscription failure now recovers automatically.
+- Live-mixing workflows: unified real-time Search (Ctrl+Alt+F), Mixer Overview (Alt+S), current strip summary (Alt+I), temporary DCA/Mute Group Spill bank (Ctrl+Alt+K, press again on the same group to clear), and Meter Watch (Alt+W, 1 s) with 2-second level peaks and clip warnings.
+- Faster navigation and native transport: faster offline startup with lower memory use, instant 1-tick tree selection and cached page opening, upgraded binary native protocol FFI, and verified live model-switch readback confirmation.
+- Quicker editing and clearer input: configurable Fader PageUp/PageDown steps (1, 3 or 5 dB in Options), Backspace reset to Unity/Center, Pan (% / l50 / r50 / c) and Fader off shorthand, Outgoing Sends Space toggle, and Repeat last announcement (Alt+A).
+- Accessibility and workflow fixes: locked CheckBox/ComboBox controls stay Tab-focusable as ReadOnly, modal Escape/Tab order and terse speech cues match across dialogs, and Show/Snippet/Snapshot/Playlist recalls, copy/paste and batch dialogs handle edge cases cleanly.
+- Updated English and Korean User Guides and Keyboard Shortcuts catalog (466 commands, 154 default shortcuts).
