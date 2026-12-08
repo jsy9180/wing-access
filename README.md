@@ -2,13 +2,13 @@
 
 Keyboard and screen-reader control for the Behringer WING family, developed by **Seongyeol Jang**.
 
-[Download 1.3.0](https://github.com/jsy9180/wing-access/releases/tag/v1.3.0) · [Report a problem](https://github.com/jsy9180/wing-access/issues)
+[Download 1.4.0](https://github.com/jsy9180/wing-access/releases/tag/v1.4.0) · [Report a problem](https://github.com/jsy9180/wing-access/issues)
 
 ## Start
 
-Windows 10/11 x64 and .NET Framework 4.8 are required. Extract the complete ZIP into a writable folder and run `bin\WingAccess.exe`. Connect through **File > Connect to console...**, or explore offline. Open `docs/index.html` in the downloaded package for the English/Korean guides and shortcut catalog.
+Windows 10/11 x64 and .NET Framework 4.8 are required. Extract the complete ZIP into a writable folder and run `bin\WingAccess.exe`. Connect through **File > Connect to console...**, or explore offline. **Help > User guide** opens the guide in your system language (Korean or English); `docs/index.html` links to both languages and shortcut catalogs.
 
-Keyboard banks, user layers and bookmarks provide quick access to your controls. Copy settings to compatible targets and undo recent edits. Meter readings, recording summaries and library tools are also included.
+Keyboard banks, workflow-aware user layers, spill views, bookmarks, live search and a 32-step back stack keep large FOH/monitor mixes fast. WING Access also provides guarded Undo/Redo, VSC (ALT IN) and chunked batch I/O routing, 16 FX rack occupancy tracking and multi-slot Tap Tempo, live metering with background Clip watch and on-demand 120-band RTA peak/feedback readout, Console Show cues and library tools.
 
 ## Testing status
 

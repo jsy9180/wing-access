@@ -1,8 +1,8 @@
-WING Access 1.3.0
-2026-12-04
+WING Access 1.4.0
+2026-12-08
 
-- Live-mixing workflows: unified real-time Search (Ctrl+Alt+F), Mixer Overview (Alt+S), current strip summary (Alt+I), temporary DCA/Mute Group Spill bank (Ctrl+Alt+K, press again on the same group to clear), and Meter Watch (Alt+W, 1 s) with 2-second level peaks and clip warnings.
-- Faster navigation and native transport: faster offline startup with lower memory use, instant 1-tick tree selection and cached page opening, upgraded binary native protocol FFI, and verified live model-switch readback confirmation.
-- Quicker editing and clearer input: configurable Fader PageUp/PageDown steps (1, 3 or 5 dB in Options), Backspace reset to Unity/Center, Pan (% / l50 / r50 / c) and Fader off shorthand, Outgoing Sends Space toggle, and Repeat last announcement (Alt+A).
-- Accessibility and workflow fixes: locked CheckBox/ComboBox controls stay Tab-focusable as ReadOnly, modal Escape/Tab order and terse speech cues match across dialogs, and Show/Snippet/Snapshot/Playlist recalls, copy/paste and batch dialogs handle edge cases cleanly.
-- Updated English and Korean User Guides and Keyboard Shortcuts catalog (466 commands, 154 default shortcuts).
+- Network resilience and live safety: warm reconnect reuses cached definitions on same-model/firmware reconnects (including manual-IP reconnects), read-only disconnect hold with explicit File > Reconnect / File > Switch to offline mode, non-blocking schema refresh, guarded Redo (Ctrl+Alt+Z), and confirmation prompts for destructive card/clock/Solo-In-Place/occupied-FX-steal/snippet-load actions.
+- Large-scale FOH, monitor Aux (SOF) and I/O workflows: Signal flow page, active-only Mix/Sends filter, bidirectional Sends flip, Faders Space mute with terse off-state tags, workflow-aware User Layers, extended Spill (DCA, Mute Group, Bus, Main, Matrix, Automix), Subgroup GRP navigation, VSC (ALT IN) live status and batch helpers, and 8-channel chunked batch I/O routing with live search filters.
+- 16 FX racks, Tap Tempo and navigation: FX slot owner labels across inserts/tree/presets/Alt+I/Alt+S, Insert-to-FX jump, owner bypass, EQ band solo and sidechain key-listen, 32-step Back navigation (Alt+Left), Ctrl+PageUp/Down across FX 1-16, BPM-to-ms entry, and global multi-slot Tap Tempo (Alt+T / Options > Tap tempo slots...).
+- Monitoring, WING-LIVE, Clip watch, RTA and Show control: unified Monitor/Solo/Talkback/Oscillator pages with custom strip names, WING-LIVE HH:MM:SS timecode and session/marker pickers, background Clip watch (Off / Mains & Monitor / All 76 strips packed in one meter report), on-demand 120-band RTA peak/feedback readout, Meter Watch pin and interval options (500 ms / 1 s / 2 s), Strip Recall Safe toggle, live Console Show cue details, and 24 new assignable live commands.
+- Streamlined expert User Guides (Help > User guide now follows Korean/English system locale) and reorganized Keyboard Shortcuts catalog (503 commands, 156 default shortcuts, 0 screen-reader default conflicts).

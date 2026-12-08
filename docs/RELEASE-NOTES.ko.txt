@@ -1,8 +1,8 @@
-WING Access 1.3.0
-2026-12-04
+WING Access 1.4.0
+2026-12-08
 
-- 라이브 믹싱 기능 5종: 실시간 통합 검색(Ctrl+Alt+F), 믹서 상태 개요(Alt+S), 현재 스트립 요약(Alt+I), DCA/뮤트 그룹 임시 Spill 뱅크(Ctrl+Alt+K, 같은 그룹 재입력 시 해제), 2초 피크·클립 표시를 포함한 1초 주기 미터 감시(Alt+W)를 추가했습니다.
-- 탐색·기동 속도 및 네이티브 전송 개선: 오프라인 기동 시간·메모리 절감, 트리 탐색 1틱 병합 및 캐시 즉시 열기, 이진 네이티브 프로토콜 FFI 전환, 라이브 모델 전환 직후 readback 확인 오류 수정을 반영했습니다.
-- 빠른 편집·입력 편의: Options의 Fader PageUp/PageDown 보폭 선택(1/3/5 dB), Backspace로 Unity/Center 복원, Pan(% / l50 / r50 / c) 및 Fader off 입력, Outgoing Sends Space 토글, 마지막 안내 다시 듣기(Alt+A)를 추가했습니다.
-- 접근성 및 워크플로 수정: 잠금 상태에서 CheckBox/ComboBox가 ReadOnly로 Tab 포커스를 유지하고, 모달 대화상자 Escape/Tab 순서와 간결 발화를 정렬했으며, Show·Snippet·Snapshot·Playlist·일괄 편집 예외 처리를 보완했습니다.
-- 영문·한국어 사용자 가이드 및 단축키 목록(466개 명령, 154개 기본 단축키)을 함께 갱신했습니다.
+- 네트워크 복원력 및 라이브 안전장치: 동일 모델·펌웨어(수동 IP 포함) 재연결 시 정의를 재사용하는 워밍 재연결, 연결 끊김 시 읽기 전용 보류 상태(File > Reconnect / File > Switch to offline mode), 비차단 스키마 갱신, 가드된 다시 실행(Redo, Ctrl+Alt+Z), 그리고 카드 포맷·세션/마커 삭제·녹음 중 정지·클럭 변경·Solo-In-Place·사용 중 FX 강탈·스니펫 로드 확인 대화상자를 추가했습니다.
+- 대규모 FOH·모니터 Aux(SOF)·I/O 워크플로: 신호 흐름(Signal flow) 페이지, 활성 센드만 보기 필터, 양방향 Sends 전환, Faders Space 뮤트 및 간결 상태 태그, 워크플로를 유지하는 사용자 레이어, Bus/Main/Matrix/Automix까지 확장된 Spill, Subgroup GRP 탐색, VSC(ALT IN) 실시간 표시·일괄 선택, 검색 필터를 갖춘 8채널 청크 일괄 I/O 라우팅을 추가했습니다.
+- 16 FX 랙·탭 템포·탐색: 인서트·트리·프리셋·Alt+I·Alt+S 전반에 FX 점유 스트립 표시, 인서트↔FX 상호 이동, 소유 스트립 바이패스, EQ 밴드 솔로 및 사이드체인 키 리슨, 32단계 뒤로 가기(Alt+Left), FX 1–16 연속 이동(Ctrl+PageUp/Down), BPM 입력→ms 변환, 다중 슬롯 전역 탭 템포(Alt+T / Options > Tap tempo slots...)를 지원합니다.
+- 모니터·WING-LIVE·클립 감시·RTA·쇼 제어: 사용자 스트립 이름을 반영한 모니터·솔로·토크백·오실레이터 페이지 정비, WING-LIVE HH:MM:SS 타임코드 및 세션/마커 선택기, 단일 미터 리포트로 묶은 백그라운드 Clip watch(Off / Mains & Monitor / All 76 strips), 온디맨드 120밴드 RTA 피크·피드백 읽기, 미터 감시 핀 고정·주기 선택(500 ms / 1 s / 2 s), 스트립 Recall Safe 토글, Console Show 실시간 큐 표시 및 24종 추가 배정 가능 명령을 반영했습니다.
+- 숙련된 라이브 엔지니어 기준으로 한·영 사용자 가이드(Help > User guide가 시스템 언어에 맞춰 한국어/영어를 자동 열기)와 단축키 목록(503개 명령, 156개 기본 단축키, 스크린 리더 기본 충돌 0건)을 전면 개편했습니다.
