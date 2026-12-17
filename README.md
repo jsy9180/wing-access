@@ -7,7 +7,7 @@ Keyboard and screen-reader control for the Behringer WING family (WING, WING Com
 ## Quick start
 
 - **Requirements**: Windows 10/11 x64 and .NET Framework 4.8.
-- **Install**: Extract the complete release ZIP into a writable folder and run `bin\WingAccess.exe`.
+- **Install**: Extract the complete release ZIP into a writable folder and run `bin\WingAccess.exe` (if Windows SmartScreen appears, choose **More info > Run anyway**).
 - **Connect or explore**: Connect via **File > Connect to console...**, or explore offline (switch models under **Options > Offline console model**).
 - **Update**: Close the app, extract the new ZIP, and copy your `user-data` and `library` folders into the new folder.
 
@@ -38,7 +38,7 @@ WING Access는 Behringer WING 제품군(WING, WING Compact, WING Rack)을 키보
 ### 시작하기
 
 - **요구 사양**: Windows 10/11 x64, .NET Framework 4.8
-- **실행**: 배포 ZIP 전체를 쓰기 가능한 폴더에 풀고 `bin\WingAccess.exe`를 실행하십시오.
+- **실행**: 배포 ZIP 전체를 쓰기 가능한 폴더에 풀고 `bin\WingAccess.exe`를 실행하십시오(Windows SmartScreen 경고가 표시되면 **추가 정보 > 실행**을 선택하십시오).
 - **연결 · 오프라인 연습**: **File > Connect to console...**로 콘솔에 연결하거나 오프라인으로 연습할 수 있습니다(**Options > Offline console model**에서 모델 선택).
 - **업데이트**: 앱을 종료한 뒤 새 ZIP을 풀고 기존 `user-data`와 `library` 폴더를 새 폴더로 복사하십시오.
 
