@@ -2,7 +2,7 @@
 
 Keyboard and screen-reader control for the Behringer WING family (WING, WING Compact, WING Rack), developed by **Seongyeol Jang**.
 
-[Download 1.5.4](https://github.com/jsy9180/wing-access/releases/tag/v1.5.4) · [Release notes](docs/RELEASE-NOTES.en.txt) · [Report a problem](https://github.com/jsy9180/wing-access/issues)
+[Download 1.5.5](https://github.com/jsy9180/wing-access/releases/tag/v1.5.5) · [Release notes](docs/RELEASE-NOTES.en.txt) · [Report a problem](https://github.com/jsy9180/wing-access/issues)
 
 ## Quick start
 
@@ -33,7 +33,7 @@ Free for individual users. Redistribution is prohibited. See [LICENSE.txt](LICEN
 
 WING Access는 Behringer WING 제품군(WING, WING Compact, WING Rack)을 키보드와 스크린 리더로 제어하는 Windows 프로그램입니다. 개발자는 **Seongyeol Jang**입니다.
 
-[1.5.4 다운로드](https://github.com/jsy9180/wing-access/releases/tag/v1.5.4) · [변경 사항](docs/RELEASE-NOTES.ko.txt) · [문제 제보](https://github.com/jsy9180/wing-access/issues)
+[1.5.5 다운로드](https://github.com/jsy9180/wing-access/releases/tag/v1.5.5) · [변경 사항](docs/RELEASE-NOTES.ko.txt) · [문제 제보](https://github.com/jsy9180/wing-access/issues)
 
 ### 시작하기
 
